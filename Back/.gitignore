@@ -7,7 +7,7 @@ build/
 
 ### STS ###
 .apt_generated
-.classpath
+.classp
 .factorypath
 .project
 .settings
@@ -17,7 +17,7 @@ bin/
 !**/src/main/**/bin/
 !**/src/test/**/bin/
 
-### IntelliJ IDEA ###
+### IntelliJ IDEA ###ath
 .idea
 *.iws
 *.iml
